@@ -1,4 +1,4 @@
-FROM node:26.13-alpine AS base
+FROM node:26.15-alpine AS base
 
 FROM base AS build-base
 # npm 12 only where npm ci runs; runtime stages keep the stock npm.
